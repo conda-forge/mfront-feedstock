@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: mfront
-  version: "5.1.0"
-  sha256: 1afd98200de332e97e86d109ce0e1aaa8f18cc6c6c81daec3218809509cdfad7
+  version: "5.2.0"
+  sha256: 73295289a7218df22fcbb59d75791862060e1723f3dcc8c5662395dd6b40fea0
 
 package:
   name: ${{ name|lower }}
@@ -18,7 +18,7 @@ build:
   # tfel-config and libTFELConfig hard-code the install prefix (PREFIXDIR) as a C string, so binary
   # files must keep going through prefix replacement (rattler-build's default; the meta.yaml had
   # detect_binary_files_with_prefix: true). Ignoring them shipped the build-time prefix (#41).
-  number: 4
+  number: 0
 
 requirements:
   build:
